@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lista de registro</title>
+    
+    <link rel="stylesheet" href="/style/estilo.css">
+    
+</head>
+
+<body>
+    <h3 class="text-center text-capitalize">Registro de dados.</h3>
+    <div>
+        <label for="user">Email/ CPF/ Conta: </label><input type="text" name="user" id="user">
+    </div>
+    <br>
+    <div>
+        <label for="senha">Senhas: </label><input type="text" name="senha" id="senha">
+    </div>
+    <br>
+    <div>
+        <label for="nome">Nome do Aplicativo: </label><input type="text" name="nome" id="nome">
+    </div>
+    <br>
+    <div>
+        <label for="assinatura">Assinatura Eletronica: </label><input type="text" name="assinatura" id="assinatura">
+    </div>
+    <div class="">
+    <button type="button" id="registro"class="">Registrar</button>
+    <button type="button" id="mostrar"class="">Mostrar</button>
+    <button type="button" id="esconder"class="">fechar</button>
+</div>
+
+    <table class="tb-style">
+        <thead>
+            <tr>
+                <th>Email/ CPF/ Conta</th>
+                <th>Senhas</th>
+                <th>Nome do Aplicativo</th>
+                <th>Assinatura Eletronica</th>
+
+            </tr>
+        </thead>
+        <tbody id="tb" class="tb-style">
+        </tbody>
+    </table>
+    
+    <p id="resposta"></p>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+.tb-style{
+padding-right: 15px;
+padding-top: 10px;
+text-align: center;
+width: 100%;
+border-collapse: collapse;
+border: 1px solid black;
+}
+.tb-style > thead{
+    background-color: black;
+    color: white;
+    text-decoration: underline white;
+    text-transform: capitalize;
+    
+}
+tr,th,td{
+    border: 1px solid black;
+    
+}
+tr{
+    height: 41px;
+}
+tr:nth-child(even){
+    background-color: rgba(161, 158, 158, 0.856);
+}
+tr:nth-child(even):hover{
+    background-color: grey;
+}
+tbody tr:hover{
+    background-color: rgb(188, 210, 229);
+}
+
+
